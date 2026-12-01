@@ -1,5 +1,4 @@
-# my-first-project-kaliguard-
-my first project is a firewall tool
+#KaliGuard-firewall-manager
 nano kaliguard.py
 #!/usr/bin/env python3
 """KaliGuard: a beginner-friendly nftables manager."""
